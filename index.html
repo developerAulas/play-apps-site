@@ -39,7 +39,7 @@
 
   async function load() {
     try {
-      const res = await fetch('apps.json', { cache: 'no-cache' });
+      const res = await fetch('https://developeraulas.github.io/play-apps-site/apps.json', { cache: 'no-cache' });
       if (!res.ok) throw new Error(res.status);
       return await res.json();
     } catch {
