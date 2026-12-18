@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:41:39.686Z",
+  "updatedAt": "2026-12-18T11:37:07.167Z",
   "apps": [
     {
       "id": "com.apex.aulas",
@@ -27,7 +27,7 @@
       "name": "aulas",
       "icon": "https://play-lh.googleusercontent.com/LLbXZda3LyLrB3FYyMJqQsy1JmWa8_HBMnK8FEQTrqN479YrxocKv1bDoQTDLNQxCXVCXxAzJulYLq8DnByjIQ",
       "url": "https://play.google.com/store/apps/details?id=com.classroom.aulas&hl=en&gl=in",
-      "rating": null
+      "rating": "4.7"
     },
     {
       "id": "com.cfl.aulas",
