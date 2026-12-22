@@ -1,5 +1,5 @@
 window.APPS_DATA = {
-  "updatedAt": "2026-12-18T11:37:07.167Z",
+  "updatedAt": "2026-12-22T08:06:35.309Z",
   "apps": [
     {
       "id": "com.apex.aulas",
@@ -209,6 +209,13 @@ window.APPS_DATA = {
       "name": "THE ATI",
       "icon": "https://play-lh.googleusercontent.com/A61W3Jf1qjs3i0o9guoOOipyGKxhYKexprLsd3iuAWE7ille4motNDx8s-wo_K1C4Xe74LgkKC74zOV-D-q2",
       "url": "https://play.google.com/store/apps/details?id=com.theati.aulas&hl=en&gl=in",
+      "rating": null
+    },
+    {
+      "id": "com.vector.aulas",
+      "name": "Vectors Academy",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaFJqqPYJxR7XZAJYUM0juJ1cFc_BmVmsedQSwbDDB9Y7OzJAH0xERpGrEnHXM9dAdbW-WjJR1F95cqipAShNaI5DeBba4",
+      "url": "https://play.google.com/store/apps/details?id=com.vector.aulas&hl=en&gl=in",
       "rating": null
     }
   ]
