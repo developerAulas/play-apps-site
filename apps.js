@@ -1,5 +1,5 @@
 window.APPS_DATA = {
-  "updatedAt": "2026-12-23T06:57:39.892Z",
+  "updatedAt": "2026-12-23T09:49:30.529Z",
   "apps": [
     {
       "id": "com.apex.aulas",
@@ -76,6 +76,13 @@ window.APPS_DATA = {
       "name": "Examcast Biplab Foundation",
       "icon": "https://play-lh.googleusercontent.com/gIhWrm3SvdAN4RHghl1Yy4aScRFFI8gd_-kHg4MDoNFhuCa1eUuZmgD_T4VUpbXJ746w0RGs3g1gZj7x5Oae",
       "url": "https://play.google.com/store/apps/details?id=com.examcast.aulas&hl=en&gl=in",
+      "rating": null
+    },
+    {
+      "id": "com.gteceducation.aulas",
+      "name": "G-TEC Education",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ29enZlKxghvA18hPjLEqj3T_P3km1UtyBgk7VnVznTtNs49W467zpXDurckGQFUrCJMKDwe2VJZ0DqaoiUXiu7G6hzA",
+      "url": "https://play.google.com/store/apps/details?id=com.gteceducation.aulas&hl=en&gl=in",
       "rating": null
     },
     {
