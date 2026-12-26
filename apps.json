@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-23T09:49:30.529Z",
+  "updatedAt": "2026-12-26T04:43:56.864Z",
   "apps": [
+    {
+      "id": "com.amruthasacademy.aulas",
+      "name": "Amrutha’s Academy",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZxaP3nhGC53xX6O08TSbLL9C6IFd_sJIFc-kUC6euEywRVhisQpX5yjUVIPpf43MtKX3eVpbr5S9L1Q_GTsokSHZmyOd4",
+      "url": "https://play.google.com/store/apps/details?id=com.amruthasacademy.aulas&hl=en&gl=in",
+      "rating": null
+    },
     {
       "id": "com.apex.aulas",
       "name": "Apex Coaching Hub",
