@@ -1,5 +1,5 @@
 window.APPS_DATA = {
-  "updatedAt": "2026-12-26T04:43:56.864Z",
+  "updatedAt": "2026-12-28T07:19:13.300Z",
   "apps": [
     {
       "id": "com.amruthasacademy.aulas",
@@ -119,6 +119,13 @@ window.APPS_DATA = {
       "icon": "https://play-lh.googleusercontent.com/CNWMvXGPTbpSAcH7vT0wshlhK1EAmNyhgXv9Di5nleAW5sj8DigAfAw2yRzfgjPdqEZxzLgwnqUVAXbBadfH",
       "url": "https://play.google.com/store/apps/details?id=com.icip.aulas.ai&hl=en&gl=in",
       "rating": "5.0"
+    },
+    {
+      "id": "com.icmscampus.aulas",
+      "name": "ICMS The Professional Campus",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbU6ne7yv30INb91HBlsZMNBncB3NrW6hdQYBOmT_m702UZAaLDdlyUQt2n_Yev-3gOFf-s3g_0jxfQE5oQLLNN5Ib9P_E",
+      "url": "https://play.google.com/store/apps/details?id=com.icmscampus.aulas&hl=en&gl=in",
+      "rating": null
     },
     {
       "id": "com.kidzhengrabari.aulas",
