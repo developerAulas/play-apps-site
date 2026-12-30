@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:39:53.711Z",
+  "updatedAt": "2026-12-30T12:49:58.574Z",
   "apps": [
     {
       "id": "com.amruthasacademy.aulas",
@@ -202,6 +202,13 @@
       "name": "Ramanujan Secondary School",
       "icon": "https://play-lh.googleusercontent.com/G1VWKcR4gyTT2otKjVFDuXBxM6i0wnbfETkg9grtJL8adP4Kw3CN_Ka8LUmBmpvhJchVXm4-dWh_3mCa_KLqEA",
       "url": "https://play.google.com/store/apps/details?id=com.aulas.ramanujanschool&hl=en&gl=in",
+      "rating": null
+    },
+    {
+      "id": "com.sahasracoaching.aulas",
+      "name": "Sahasra Coaching",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphat1cgOabBtNEjQLgakR3eH8hwabNSH22zCtSojfz__8SaizIJYdXky01wAwGIJ04U-PImIQTy1t-r4_pxFiEfC_L4MAUfE",
+      "url": "https://play.google.com/store/apps/details?id=com.sahasracoaching.aulas&hl=en&gl=in",
       "rating": null
     },
     {
