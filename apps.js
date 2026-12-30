@@ -1,5 +1,5 @@
 window.APPS_DATA = {
-  "updatedAt": "2026-12-30T12:49:58.574Z",
+  "updatedAt": "2026-12-30T22:37:51.136Z",
   "apps": [
     {
       "id": "com.amruthasacademy.aulas",
@@ -174,6 +174,13 @@ window.APPS_DATA = {
       "name": "Nonee's Tutorials",
       "icon": "https://play-lh.googleusercontent.com/ppmj6Uk7n6Ws0ex0ZtvDL109nq8VQBVzMxJ19kt92IetHIA_1VuedBs_SD-ZhRI0aH81IhGH5Ibk4dBn0HGf",
       "url": "https://play.google.com/store/apps/details?id=com.noneestutorials.aulas&hl=en&gl=in",
+      "rating": null
+    },
+    {
+      "id": "com.panjimstudypoint.aulas",
+      "name": "Panjim Study Point",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbDWAskkF-6GtHhW-WBvrtKH3lwqd_k9ifRG3l-6bJZ0W23zb0shPgX5GoaTdw3q_56D_XSjwOtX7_J3TNCji6ziCdiczA",
+      "url": "https://play.google.com/store/apps/details?id=com.panjimstudypoint.aulas&hl=en&gl=in",
       "rating": null
     },
     {
