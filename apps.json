@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:19:13.300Z",
+  "updatedAt": "2026-12-30T11:39:53.711Z",
   "apps": [
     {
       "id": "com.amruthasacademy.aulas",
@@ -13,6 +13,13 @@
       "name": "Apex Coaching Hub",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaF1P3ZzcVHU1cwpvv_Lu0pwO_PNfvraez94NI509AyNuLq72n7kWePKLsfIwO3R4imeksEbIUp5tCk5GdhxTByOV8iFzM",
       "url": "https://play.google.com/store/apps/details?id=com.apex.aulas&hl=en&gl=in",
+      "rating": null
+    },
+    {
+      "id": "com.apnaformula.aulas",
+      "name": "Apna Formula",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha3nbIJDkpYoXXn35dCMDb-7sW8zeHQHD0mCKknuGxUA0dLqSWW6R9CO0IpF_-zhXKlzLb5LiFG0vAvjaORRkZ1h-2GyGs",
+      "url": "https://play.google.com/store/apps/details?id=com.apnaformula.aulas&hl=en&gl=in",
       "rating": null
     },
     {
